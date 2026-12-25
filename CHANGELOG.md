@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.1.14](https://github.com/Zenoo/franckdemoute.fr/compare/franckdemoute.fr-v5.1.13...franckdemoute.fr-v5.1.14) (2026-12-25)
+
+
+### Bug Fixes
+
+* Update deps ([e67b94d](https://github.com/Zenoo/franckdemoute.fr/commit/e67b94de20a5908e28be8234c4b49f4ea97f7184))
+
 ## [5.1.13](https://github.com/Zenoo/franckdemoute.fr/compare/franckdemoute.fr-v5.1.12...franckdemoute.fr-v5.1.13) (2026-06-15)
 
 
